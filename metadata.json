@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Autonomous personal AI command interface featuring an interactive Arc Reactor HUD, Observe-Think-Act task planner, vision chat, editable SOUL/USER/AGENT memory, neural voice synthesis, device diagnostics, and Code Black lockout mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
